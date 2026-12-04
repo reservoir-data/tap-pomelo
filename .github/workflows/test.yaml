@@ -21,13 +21,6 @@ jobs:
     permissions:
       contents: read
       pull-requests: read
-    with:
-      runtime-paths: |
-        tap_pomelo/**
-        tests/**
-        pyproject.toml
-        uv.lock
-        .github/workflows/**
     secrets:
       test-env: |
         TAP_POMELO_API_URL=${{ secrets.TAP_POMELO_API_URL }}
