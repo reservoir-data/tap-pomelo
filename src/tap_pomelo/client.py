@@ -21,7 +21,7 @@ class PomeloStream(RESTStream[int]):
     @property
     @override
     def url_base(self) -> str:
-        return self.config["api_url"]  # type: ignore[no-any-return]
+        return self.config["api_url"]  # mypy: ignore[no-any-return]
 
     @property
     @override
